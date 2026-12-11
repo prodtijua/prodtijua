@@ -8,8 +8,9 @@ student studying software in his free time, newbie fullstack dev, nixos glazer. 
 * linux
 * qml
 * html/css
-* rust (learning)
+* rust
 * git/github
+* antigravity
 ### libraries
 * django
 * pandas, matplotlib
